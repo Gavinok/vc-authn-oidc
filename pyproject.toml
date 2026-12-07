@@ -19,7 +19,7 @@ package-mode = false
 python = ">=3.13,<4.0"
 fastapi = "^0.165.0"
 jinja2 = "^3.1.6"
-oic = "^1.7.0"
+oic = "^1.8.0"
 pymongo = "^4.20.1"
 pyop = { version = "^3.4.2", extras = ["redis"] }
 python-multipart = "^0.0.34" # required by fastapi to serve/upload files
