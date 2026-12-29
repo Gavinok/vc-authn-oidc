@@ -15,6 +15,10 @@
   },
   "overrides": {
     "@nuxt/devtools-ui-kit": "^3.4.1",
-    "esbuild": "^0.28.2"
+    "esbuild": "^0.28.2",
+    "tar": "^8.2.3",
+    "readdir-glob": {
+      "minimatch": "^11.0.31"
+    }
   }
 }
