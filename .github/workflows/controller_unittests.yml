@@ -29,7 +29,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: Install dependencies
         run: |
-          pip3 install --no-cache-dir poetry==2.4.1
+          pip3 install --no-cache-dir poetry==2.5.4
           poetry install --no-root
       - name: Lint with ruff
         working-directory: ./oidc-controller
